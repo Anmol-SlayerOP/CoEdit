@@ -36,6 +36,54 @@ A collaborative, real-time code editor where users can seamlessly code together.
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+
+---
+
+## 📸 Screenshots & Features
+
+### 🏠 Home & Room Join
+<img src="https://drive.google.com/file/d/1j_5C2B29cIXkfsf1ehaQsYbQv3esBeix/view?usp=drive_link" width="1000"/>
+
+**What you see here:**
+- Users can enter a **Room ID & Username**
+- Option to **generate unique room**
+- Clean onboarding UI for quick collaboration start
+
+---
+
+### ⚡ Code Execution Panel
+<img src="https://drive.google.com/file/d/1K_8ypIYCwuhQ8jB0MEbZoB62HNPe7uHD/view?usp=drive_link" width="1000"/>
+
+**Features visible:**
+- Run code directly inside browser  
+- Select programming language  
+- Input box for custom test cases  
+- Output console for instant results  
+
+---
+
+### 💻 Real-time Code Editor
+<img src="https://drive.google.com/file/d/1bLYTLFOUFoOYTyANIJ6warKDhB13Pqss/view?usp=drive_link" width="1000"/>
+
+**Features visible:**
+- Multi-file editor panel  
+- Syntax highlighting & auto suggestions  
+- Real-time typing sync between users  
+- File explorer for managing project structure  
+
+---
+
+### 🤝 Collaboration (Chat + Users + Whiteboard)
+<img src="https://drive.google.com/file/d/1UYM2O3UUHjwU0Rnby4kke89uDatssuG0/view?usp=drive_link" width="1000"/>
+
+**Features visible:**
+- 💬 Group chat for communication  
+- 👥 Active/Live users list with status  
+- 🎨 Shared whiteboard for brainstorming  
+- Real-time updates across all users  
+
+---
+
 ## ⚙️ Installation
 
 1. **Fork this repository:** Click the Fork button located in the top-right corner of this page to fork the repository.
