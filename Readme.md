@@ -42,7 +42,7 @@ A collaborative, real-time code editor where users can seamlessly code together.
 ## 📸 Screenshots & Features
 
 ### 🏠 Home & Room Join
-<img src="https://drive.google.com/file/d/1j_5C2B29cIXkfsf1ehaQsYbQv3esBeix/view?usp=drive_link" width="1000"/>
+<img src="https://drive.google.com/uc?id=1j_5C2B29cIXkfsf1ehaQsYbQv3esBeix" width="1000"/>
 
 **What you see here:**
 - Users can enter a **Room ID & Username**
@@ -52,7 +52,7 @@ A collaborative, real-time code editor where users can seamlessly code together.
 ---
 
 ### ⚡ Code Execution Panel
-<img src="https://drive.google.com/file/d/1K_8ypIYCwuhQ8jB0MEbZoB62HNPe7uHD/view?usp=drive_link" width="1000"/>
+<img src="https://drive.google.com/uc?id=1K_8ypIYCwuhQ8jB0MEbZoB62HNPe7uHD" width="1000"/>
 
 **Features visible:**
 - Run code directly inside browser  
@@ -63,7 +63,7 @@ A collaborative, real-time code editor where users can seamlessly code together.
 ---
 
 ### 💻 Real-time Code Editor
-<img src="https://drive.google.com/file/d/1bLYTLFOUFoOYTyANIJ6warKDhB13Pqss/view?usp=drive_link" width="1000"/>
+<img src="https://drive.google.com/uc?id=1bLYTLFOUFoOYTyANIJ6warKDhB13Pqss" width="1000"/>
 
 **Features visible:**
 - Multi-file editor panel  
@@ -74,7 +74,7 @@ A collaborative, real-time code editor where users can seamlessly code together.
 ---
 
 ### 🤝 Collaboration (Chat + Users + Whiteboard)
-<img src="https://drive.google.com/file/d/1UYM2O3UUHjwU0Rnby4kke89uDatssuG0/view?usp=drive_link" width="1000"/>
+<img src="https://drive.google.com/uc?id=1UYM2O3UUHjwU0Rnby4kke89uDatssuG0" width="1000"/>
 
 **Features visible:**
 - 💬 Group chat for communication  
